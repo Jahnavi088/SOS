@@ -627,9 +627,6 @@ class _IconsPageState extends State<IconsPage>
                 builder: (context, constraints) {
                   final double width = MediaQuery.of(context).size.width;
                   int crossAxisCount = 4;
-                  if (width > 1200) crossAxisCount = 8;
-                  else if (width > 900) crossAxisCount = 7;
-                  else if (width > 600) crossAxisCount = 6;
 
                   return GridView.builder(
                     shrinkWrap: true,
